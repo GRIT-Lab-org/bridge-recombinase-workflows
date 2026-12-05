@@ -1,0 +1,5 @@
+numpy==1.26.4
+scipy==1.12.0
+openpyxl==3.1.5
+reportlab==4.4.10
+PyMuPDF==1.27.2

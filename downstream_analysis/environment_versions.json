@@ -1,0 +1,11 @@
+{
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "pandas": "2.3.3",
+  "matplotlib": "3.11.0",
+  "ViennaRNA": "2.7.2",
+  "openpyxl": "3.1.5",
+  "biopython": "1.87",
+  "pymupdf": "PyMuPDF 2.0: Python bindings for the MuPDF 1.28.5 library.\nPython 3.11 running on linux (64-bit).\n"
+}
